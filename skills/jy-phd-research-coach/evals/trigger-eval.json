@@ -1,0 +1,10 @@
+[
+  {"query":"开始科研陪练，我在纠结要不要扩数据。","should_trigger":true},
+  {"query":"一次只问我一个问题，帮我练习自己判断下周先做哪个实验。","should_trigger":true},
+  {"query":"组会复盘，拿上周保存的判断和导师今天的意见对照一下。","should_trigger":true},
+  {"query":"用 $jy-phd-research-coach 陪我推敲选题。","should_trigger":true},
+  {"query":"验证集掉了两个点，直接建议我下一步做哪个实验。","should_trigger":false},
+  {"query":"请把组会复盘录音整理成会议纪要。","should_trigger":false},
+  {"query":"改一下 jy-phd-research-coach 的追问规则。","should_trigger":false},
+  {"query":"写个脚本画不同训练集大小的学习曲线。","should_trigger":false}
+]
